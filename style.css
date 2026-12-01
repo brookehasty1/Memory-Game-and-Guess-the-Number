@@ -1,0 +1,36 @@
+:root{--bg:#1d2a44;--panel:#2a3a5c;--ink:#f1f4fa;--muted:#aab6d0;--accent:#f2b134;--good:#6fd39a;--bad:#ff8a80;--card:#eef2f7}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Trebuchet MS","Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header,main,footer{max-width:760px;margin:0 auto;padding:1rem}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+h1{font-size:1.9rem;margin:.2rem 0}
+nav a{color:var(--accent);font-weight:bold}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.panel{background:var(--panel);border-radius:10px;padding:1rem 1.25rem;margin-bottom:1rem}
+.bar{display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:.75rem;color:var(--muted)}
+.bar strong{color:var(--ink);font-variant-numeric:tabular-nums}
+input,select,button{font:inherit;padding:.5rem .75rem;border-radius:6px;border:2px solid #4a5d86}
+input,select{background:#fff;color:#111}
+button{background:var(--accent);color:#1d2a44;font-weight:bold;cursor:pointer;border-color:var(--accent)}
+button.secondary{background:transparent;color:var(--ink);border-color:#4a5d86}
+#status{min-height:1.6em;font-weight:bold}
+.good{color:var(--good)}.bad{color:var(--bad)}
+.stats{display:flex;gap:2rem;flex-wrap:wrap}
+.stats div{display:flex;flex-direction:column}
+.stats span{font-size:1.8rem;font-weight:bold;font-variant-numeric:tabular-nums}
+.stats small{color:var(--muted)}
+#history{color:var(--muted);margin:.5rem 0 0}
+fieldset{border:1px solid #4a5d86;border-radius:8px;margin:0 0 .75rem}
+label{margin-right:.9rem;display:inline-block}
+table#board{border-spacing:8px;margin:0 auto}
+#board td{padding:0}
+.card{width:72px;height:72px;padding:0;border-radius:8px;border:2px solid #4a5d86;background:#34497a;color:var(--ink);font-size:1.4rem;display:block;position:relative}
+.card img{width:80%;height:80%;display:none;margin:auto}
+.card .num{display:block}
+.card.up{background:var(--card);border-color:var(--accent)}
+.card.up img{display:block}.card.up .num{display:none}
+.card.done{opacity:.55;cursor:default}
+#leaderboard{padding-left:1.4rem}
+#leaderboard li{margin:.25rem 0}
+@media (max-width:520px){.card{width:52px;height:52px;font-size:1.1rem}#board{border-spacing:5px}}
+@media (prefers-reduced-motion:no-preference){.card{transition:background .15s}}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory Matching Game - Part B</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Memory Matching Game</h1>
+  <nav><a href="index.html">Part A: Number Guessing Game</a></nav>
+</header>
+<main>
+  <section class="panel" id="setupPanel">
+    <h2>Game Setup</h2>
+    <form id="setupForm">
+      <fieldset>
+        <legend>Difficulty</legend>
+        <label><input type="radio" name="difficulty" value="3" checked> Easy (3 seconds)</label>
+        <label><input type="radio" name="difficulty" value="5"> Medium (5 seconds)</label>
+        <label><input type="radio" name="difficulty" value="8"> Hard (8 seconds)</label>
+      </fieldset>
+      <fieldset>
+        <legend>Number of Pairs</legend>
+        <label><input type="radio" name="pairs" value="8" checked> 8 Pairs</label>
+        <label><input type="radio" name="pairs" value="10"> 10 Pairs</label>
+        <label><input type="radio" name="pairs" value="12"> 12 Pairs</label>
+      </fieldset>
+      <button type="submit" id="startBtn">Start Game</button>
+    </form>
+  </section>
+
+  <section class="panel" id="gamePanel" hidden>
+    <div class="bar">
+      <span>Score <strong id="score">0</strong></span>
+      <span id="timerLabel">Time left</span> <strong id="timer">0</strong>
+      <span>Matched <strong id="matched">0</strong></span>
+      <span>Misses <strong id="misses">0</strong></span>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <table id="board" aria-label="Memory cards"></table>
+    <p><button type="button" id="quitBtn" class="secondary">New game</button></p>
+  </section>
+
+  <section class="panel">
+    <h2>Leaderboard</h2>
+    <ol id="leaderboard"></ol>
+    <button type="button" id="clearBtn" class="secondary">Clear leaderboard</button>
+  </section>
+</main>
+<footer><a href="index.html">Back to Part A</a></footer>
+<script src="sound.js"></script>
+<script src="memory.js"></script>
+</body>
+</html>
